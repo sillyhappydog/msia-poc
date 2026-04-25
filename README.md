@@ -129,7 +129,7 @@ Yu Michino (道野 遊)
   title={Multi-Surface Intersection Attention: Proof of Concept},
   author={Michino, Yu},
   year={2026},
-  url={https://github.com/sillyhappydog/msia-poc}
+  url={https://github.com/sillyhappydog/msia-poc},
   doi={10.5281/zenodo.19774936}
 }
 ```
