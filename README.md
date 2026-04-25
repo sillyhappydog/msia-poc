@@ -1,5 +1,7 @@
 # msia-poc
 
+[![DOI](https://zenodo.org/badge/1218734290.svg)](https://doi.org/10.5281/zenodo.19774936)
+
 **Attention weights as the product of multiple scoring surfaces.**
 
 PoC demonstrating that elementwise multiplication of learned attention scores produces sharp, causally necessary focus — without encoder layers — where standard softmax attention fails.
@@ -128,5 +130,6 @@ Yu Michino (道野 遊)
   author={Michino, Yu},
   year={2026},
   url={https://github.com/sillyhappydog/msia-poc}
+  doi={10.5281/zenodo.19774936}
 }
 ```
