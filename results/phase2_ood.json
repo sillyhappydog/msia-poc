@@ -1,0 +1,7094 @@
+[
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.44765625,
+    "seq_acc": 0.0125,
+    "attention": {
+      "correct_pos_mass": 0.23402853369712828,
+      "entropy": 1.6169097185134889,
+      "top1_pos_acc": 0.3378125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3672940340909091,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.1873079776763916,
+      "entropy": 1.9658989667892457,
+      "top1_pos_acc": 0.2833984375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.355078125,
+    "seq_acc": 0.001171875,
+    "attention": {
+      "correct_pos_mass": 0.14855847954750062,
+      "entropy": 1.985133910179138,
+      "top1_pos_acc": 0.189609375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.23251488095238096,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09247589886188506,
+      "entropy": 2.6830498337745667,
+      "top1_pos_acc": 0.1380859375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.47063802083333334,
+    "seq_acc": 0.0328125,
+    "attention": {
+      "correct_pos_mass": 0.25671104788780214,
+      "entropy": 1.7161283314228057,
+      "top1_pos_acc": 0.317578125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.30433238636363635,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.18559327244758606,
+      "entropy": 1.8458351731300353,
+      "top1_pos_acc": 0.255625,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.266796875,
+    "seq_acc": 0.00078125,
+    "attention": {
+      "correct_pos_mass": 0.15935757875442505,
+      "entropy": 2.0510409235954286,
+      "top1_pos_acc": 0.188671875,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2216517857142857,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09340125739574433,
+      "entropy": 2.58368866443634,
+      "top1_pos_acc": 0.12662109375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.4236328125,
+    "seq_acc": 0.009765625,
+    "attention": {
+      "correct_pos_mass": 0.26264140009880066,
+      "entropy": 1.537385255098343,
+      "top1_pos_acc": 0.274921875,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3444957386363636,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2045731747150421,
+      "entropy": 1.7953065156936645,
+      "top1_pos_acc": 0.2558203125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.28828125,
+    "seq_acc": 0.00078125,
+    "attention": {
+      "correct_pos_mass": 0.17721083223819734,
+      "entropy": 1.926513773202896,
+      "top1_pos_acc": 0.173203125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.22118675595238096,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09834628283977509,
+      "entropy": 2.7751829743385317,
+      "top1_pos_acc": 0.12396484375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5097005208333333,
+    "seq_acc": 0.048828125,
+    "attention": {
+      "correct_pos_mass": 0.2688443112373352,
+      "entropy": 1.3518110275268556,
+      "top1_pos_acc": 0.285,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.42681107954545455,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.22940364003181457,
+      "entropy": 2.3242541432380674,
+      "top1_pos_acc": 0.3737109375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.37428385416666665,
+    "seq_acc": 0.00234375,
+    "attention": {
+      "correct_pos_mass": 0.12958847105503082,
+      "entropy": 2.030736005306244,
+      "top1_pos_acc": 0.138046875,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.19577752976190477,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08713960766792297,
+      "entropy": 3.4502548933029176,
+      "top1_pos_acc": 0.15916015625,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5531901041666667,
+    "seq_acc": 0.089453125,
+    "attention": {
+      "correct_pos_mass": 0.288300564289093,
+      "entropy": 1.4726914525032044,
+      "top1_pos_acc": 0.35578125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.37446732954545453,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.19479303538799286,
+      "entropy": 2.0321745753288267,
+      "top1_pos_acc": 0.304375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.36516927083333334,
+    "seq_acc": 0.001171875,
+    "attention": {
+      "correct_pos_mass": 0.15661635637283325,
+      "entropy": 1.995485347509384,
+      "top1_pos_acc": 0.190625,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.18430059523809525,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.07986033827066422,
+      "entropy": 3.12572728395462,
+      "top1_pos_acc": 0.13595703125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5307942708333333,
+    "seq_acc": 0.084765625,
+    "attention": {
+      "correct_pos_mass": 0.2749051916599274,
+      "entropy": 1.4888276875019073,
+      "top1_pos_acc": 0.356484375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.39751420454545455,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.20500287175178528,
+      "entropy": 2.2080626249313355,
+      "top1_pos_acc": 0.345546875,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.361328125,
+    "seq_acc": 0.001953125,
+    "attention": {
+      "correct_pos_mass": 0.11429689407348632,
+      "entropy": 2.2242193818092346,
+      "top1_pos_acc": 0.15109375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.16181175595238095,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.07161122232675553,
+      "entropy": 3.4167980909347535,
+      "top1_pos_acc": 0.1305078125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.48984375,
+    "seq_acc": 0.03125,
+    "attention": {
+      "correct_pos_mass": 0.2754535794258118,
+      "entropy": 1.3015957117080688,
+      "top1_pos_acc": 0.280546875,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.402734375,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2581722569465637,
+      "entropy": 2.2522096395492555,
+      "top1_pos_acc": 0.3612109375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.3819661458333333,
+    "seq_acc": 0.001953125,
+    "attention": {
+      "correct_pos_mass": 0.1356198513507843,
+      "entropy": 2.412319540977478,
+      "top1_pos_acc": 0.154296875,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.19055059523809523,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10491874396800994,
+      "entropy": 3.5123804211616516,
+      "top1_pos_acc": 0.159609375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.49322916666666666,
+    "seq_acc": 0.038671875,
+    "attention": {
+      "correct_pos_mass": 0.2729459249973297,
+      "entropy": 1.3055747330188752,
+      "top1_pos_acc": 0.26015625,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3897372159090909,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.22867518186569213,
+      "entropy": 2.2974092841148375,
+      "top1_pos_acc": 0.3403125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.38131510416666664,
+    "seq_acc": 0.00234375,
+    "attention": {
+      "correct_pos_mass": 0.13949561178684233,
+      "entropy": 2.1575721859931947,
+      "top1_pos_acc": 0.134765625,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.18800223214285713,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10119213461875916,
+      "entropy": 3.535834717750549,
+      "top1_pos_acc": 0.155703125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.501953125,
+    "seq_acc": 0.056640625,
+    "attention": {
+      "correct_pos_mass": 0.2908367598056793,
+      "entropy": 1.3977119207382203,
+      "top1_pos_acc": 0.290234375,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.38327414772727275,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.22859113812446594,
+      "entropy": 2.259885883331299,
+      "top1_pos_acc": 0.35015625,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.391796875,
+    "seq_acc": 0.001953125,
+    "attention": {
+      "correct_pos_mass": 0.14422368347644807,
+      "entropy": 2.535858464241028,
+      "top1_pos_acc": 0.162421875,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "baseline",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.1663876488095238,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08379362404346466,
+      "entropy": 3.522322106361389,
+      "top1_pos_acc": 0.14453125,
+      "surfaces": []
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5428385416666667,
+    "seq_acc": 0.05546875,
+    "attention": {
+      "correct_pos_mass": 0.26041978478431704,
+      "entropy": 1.83427894115448,
+      "top1_pos_acc": 0.275625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.006873505522565144,
+          "min": 7.353928121837938e-13,
+          "max": 0.3105999827384949
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.38221226389815166,
+          "min": 0.021278420463204384,
+          "max": 0.993062436580658
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.33884943181818183,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.20392542839050293,
+      "entropy": 2.2022260308265684,
+      "top1_pos_acc": 0.262734375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.06302667617797851,
+          "min": 7.353928121837938e-13,
+          "max": 0.9559528827667236
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.4601099693484423,
+          "min": 0.021278420463204384,
+          "max": 0.993062436580658
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.4279296875,
+    "seq_acc": 0.008984375,
+    "attention": {
+      "correct_pos_mass": 0.18249644517898558,
+      "entropy": 2.351831555366516,
+      "top1_pos_acc": 0.195234375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.00511974999934067,
+          "min": 9.66157817812452e-13,
+          "max": 0.3105999827384949
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.29400637402946567,
+          "min": 0.021278420463204384,
+          "max": 0.993062436580658
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.15654761904761905,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08608486503362656,
+      "entropy": 3.2551888942718508,
+      "top1_pos_acc": 0.10564453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.08655908278477045,
+          "min": 9.66157817812452e-13,
+          "max": 0.9559528827667236
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.41971546314380787,
+          "min": 0.021278420463204384,
+          "max": 0.993062436580658
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.4822916666666667,
+    "seq_acc": 0.026953125,
+    "attention": {
+      "correct_pos_mass": 0.2219192135334015,
+      "entropy": 1.7054039776325225,
+      "top1_pos_acc": 0.234453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.06374579057460877,
+          "min": 4.1077181261485463e-13,
+          "max": 0.988849401473999
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.04928888693088439,
+          "min": 0.00010247266618534923,
+          "max": 0.5493026971817017
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.1715909090909091,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.1381033653020859,
+      "entropy": 2.169729161262512,
+      "top1_pos_acc": 0.13515625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.26617945880424687,
+          "min": 4.1077181261485463e-13,
+          "max": 0.9989722967147827
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06290996156087736,
+          "min": 0.00010247266618534923,
+          "max": 0.5493026971817017
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.35403645833333336,
+    "seq_acc": 0.00078125,
+    "attention": {
+      "correct_pos_mass": 0.1293209046125412,
+      "entropy": 1.7310648560523987,
+      "top1_pos_acc": 0.108046875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.04170525750996154,
+          "min": 4.1077181261485463e-13,
+          "max": 0.988849401473999
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.03376778013912248,
+          "min": 0.00010247266618534923,
+          "max": 0.4324693977832794
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.10437127976190476,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.051435650289058686,
+      "entropy": 2.872098135948181,
+      "top1_pos_acc": 0.05568359375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1863099538544078,
+          "min": 4.1077099946322526e-13,
+          "max": 0.9989722967147827
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.05390427012502411,
+          "min": 0.00010247266618534923,
+          "max": 0.4324693977832794
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5671223958333333,
+    "seq_acc": 0.060546875,
+    "attention": {
+      "correct_pos_mass": 0.3072150957584381,
+      "entropy": 1.291086918115616,
+      "top1_pos_acc": 0.3240625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.001807170801046418,
+          "min": 6.192074379002216e-20,
+          "max": 0.5284951329231262
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.19053406785174115,
+          "min": 0.004442091099917889,
+          "max": 0.9235222339630127
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.297265625,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.20980744004249574,
+      "entropy": 1.9300472915172577,
+      "top1_pos_acc": 0.2438671875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.03861918240058713,
+          "min": 6.192074379002216e-20,
+          "max": 0.9952979683876038
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.27552203294707506,
+          "min": 0.004442091099917889,
+          "max": 0.9235222339630127
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.42389322916666666,
+    "seq_acc": 0.003125,
+    "attention": {
+      "correct_pos_mass": 0.2050740283727646,
+      "entropy": 1.194238728284836,
+      "top1_pos_acc": 0.225859375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0020660626667517203,
+          "min": 6.192074379002216e-20,
+          "max": 0.5284951329231262
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.13821015581672574,
+          "min": 0.004442091099917889,
+          "max": 0.9235222339630127
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.11469494047619047,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.07658160179853439,
+      "entropy": 2.755866456031799,
+      "top1_pos_acc": 0.10494140625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.03221185695977859,
+          "min": 6.192074379002216e-20,
+          "max": 0.9952979683876038
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.26547092108078946,
+          "min": 0.004442091099917889,
+          "max": 0.9235222339630127
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.45026041666666666,
+    "seq_acc": 0.022265625,
+    "attention": {
+      "correct_pos_mass": 0.24581085681915282,
+      "entropy": 1.0253406137228012,
+      "top1_pos_acc": 0.25375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.012729071814839434,
+          "min": 1.0813904632867022e-10,
+          "max": 0.999984860420227
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7566241827243712,
+          "min": 0.010228698141872883,
+          "max": 0.9307966232299805
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3904474431818182,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2753225064277649,
+      "entropy": 1.9465181410312653,
+      "top1_pos_acc": 0.3674609375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.14937309079053926,
+          "min": 7.162757886813864e-11,
+          "max": 0.9999939203262329
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.6542508604468369,
+          "min": 0.004853005520999432,
+          "max": 0.9301518797874451
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.358203125,
+    "seq_acc": 0.00078125,
+    "attention": {
+      "correct_pos_mass": 0.12257416307926178,
+      "entropy": 2.544588601589203,
+      "top1_pos_acc": 0.124296875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0013289385482116983,
+          "min": 1.3227481610034175e-10,
+          "max": 0.9998891353607178
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8251789950147087,
+          "min": 0.016235321760177612,
+          "max": 0.9401154518127441
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.1985863095238095,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.13312835454940797,
+      "entropy": 2.933159279823303,
+      "top1_pos_acc": 0.16181640625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.10528039437753182,
+          "min": 9.077105039834166e-11,
+          "max": 0.9999885559082031
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7116409603165992,
+          "min": 0.0045089880004525185,
+          "max": 0.9355591535568237
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5117838541666667,
+    "seq_acc": 0.046875,
+    "attention": {
+      "correct_pos_mass": 0.2895012438297272,
+      "entropy": 0.9702784866094589,
+      "top1_pos_acc": 0.31796875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.023482593094430317,
+          "min": 2.5360553657094442e-09,
+          "max": 0.9999516010284424
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.41939880557176545,
+          "min": 0.0008186115883290768,
+          "max": 0.9853416085243225
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3103693181818182,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.25951143860816955,
+      "entropy": 1.9907574236392975,
+      "top1_pos_acc": 0.355703125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.20879835082263482,
+          "min": 2.0102797204657463e-09,
+          "max": 0.9999954700469971
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.2899849738144293,
+          "min": 0.0005904537974856794,
+          "max": 0.9834798574447632
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.3794921875,
+    "seq_acc": 0.005078125,
+    "attention": {
+      "correct_pos_mass": 0.1183859258890152,
+      "entropy": 1.9690455555915833,
+      "top1_pos_acc": 0.132265625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.003293648958206177,
+          "min": 2.96227531393356e-09,
+          "max": 0.9995967745780945
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.5643871486334153,
+          "min": 0.0013756983680650592,
+          "max": 0.9845067858695984
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.19127604166666667,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10076633840799332,
+      "entropy": 2.8037880659103394,
+      "top1_pos_acc": 0.1420703125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1131323845003858,
+          "min": 2.150049027704881e-09,
+          "max": 0.999994158744812
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.32269104380666475,
+          "min": 0.0005362996598705649,
+          "max": 0.98073410987854
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5192057291666666,
+    "seq_acc": 0.0421875,
+    "attention": {
+      "correct_pos_mass": 0.28653189301490783,
+      "entropy": 1.0126005917787553,
+      "top1_pos_acc": 0.28640625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.019781907593331687,
+          "min": 1.9516201155145296e-10,
+          "max": 0.9999237060546875
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.694664559713224,
+          "min": 0.008144795894622803,
+          "max": 0.9686664938926697
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.36555397727272726,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2366508412361145,
+      "entropy": 2.2107726693153382,
+      "top1_pos_acc": 0.3210546875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.19078056986738995,
+          "min": 1.706182695127012e-10,
+          "max": 0.999995231628418
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.5469102050036919,
+          "min": 0.005279813427478075,
+          "max": 0.9668722748756409
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.39557291666666666,
+    "seq_acc": 0.001953125,
+    "attention": {
+      "correct_pos_mass": 0.14504356622695924,
+      "entropy": 2.061768651008606,
+      "top1_pos_acc": 0.154609375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.003037178060154856,
+          "min": 2.468288629042803e-10,
+          "max": 0.99957674741745
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8056890643084491,
+          "min": 0.012497847899794579,
+          "max": 0.9672307968139648
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.16283482142857142,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08711081475019455,
+      "entropy": 3.293645906448364,
+      "top1_pos_acc": 0.1186328125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.13517973676139924,
+          "min": 2.1484533596627386e-10,
+          "max": 0.9999939203262329
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.5884916931905865,
+          "min": 0.00443603890016675,
+          "max": 0.9676317572593689
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.4650390625,
+    "seq_acc": 0.028125,
+    "attention": {
+      "correct_pos_mass": 0.2717865097522736,
+      "entropy": 0.9747925192117691,
+      "top1_pos_acc": 0.2646875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.008794389963150025,
+          "min": 8.138728579965004e-11,
+          "max": 0.9998817443847656
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.6973972785763625,
+          "min": 0.034790124744176865,
+          "max": 0.9674289226531982
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.36693892045454546,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.29174479365348815,
+      "entropy": 1.9809395253658295,
+      "top1_pos_acc": 0.376171875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.13111472990454698,
+          "min": 6.43110911746625e-11,
+          "max": 0.9999963045120239
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.6236076280547351,
+          "min": 0.01995658501982689,
+          "max": 0.970364511013031
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.3919921875,
+    "seq_acc": 0.001953125,
+    "attention": {
+      "correct_pos_mass": 0.15427135705947875,
+      "entropy": 2.219495940208435,
+      "top1_pos_acc": 0.158671875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0010904593195444272,
+          "min": 1.0452606835631428e-10,
+          "max": 0.9990326166152954
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7540213276427469,
+          "min": 0.09419535100460052,
+          "max": 0.959395170211792
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2109002976190476,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.13172411441802978,
+      "entropy": 3.0472071409225463,
+      "top1_pos_acc": 0.16236328125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.10234904866159698,
+          "min": 6.370348692996686e-11,
+          "max": 0.9999927282333374
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.6275443974247685,
+          "min": 0.02055952697992325,
+          "max": 0.9690320491790771
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.46282552083333334,
+    "seq_acc": 0.020703125,
+    "attention": {
+      "correct_pos_mass": 0.24398930311203004,
+      "entropy": 1.2298251390457153,
+      "top1_pos_acc": 0.2303125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.01692310746123151,
+          "min": 2.7239120247574133e-12,
+          "max": 0.9999867677688599
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.5404721478718083,
+          "min": 0.013837804086506367,
+          "max": 0.9516290426254272
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.31491477272727275,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.23398935437202453,
+      "entropy": 2.2204549670219422,
+      "top1_pos_acc": 0.3322265625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.2199338094199576,
+          "min": 4.8906152565197925e-12,
+          "max": 0.9999991655349731
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.4169569694705126,
+          "min": 0.010212235152721405,
+          "max": 0.9776121377944946
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.382421875,
+    "seq_acc": 0.00234375,
+    "attention": {
+      "correct_pos_mass": 0.11094062685966492,
+      "entropy": 2.80461049079895,
+      "top1_pos_acc": 0.121015625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0017410449334132817,
+          "min": 5.522841298871706e-12,
+          "max": 0.9995330572128296
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.6331554102014613,
+          "min": 0.05377288535237312,
+          "max": 0.9372972846031189
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.20232514880952382,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.11143701493740082,
+      "entropy": 3.1023884534835817,
+      "top1_pos_acc": 0.1506640625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.13063620108145255,
+          "min": 1.3523266707837767e-11,
+          "max": 0.9999978542327881
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.41214316850827065,
+          "min": 0.01162441074848175,
+          "max": 0.9646592140197754
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5152994791666666,
+    "seq_acc": 0.017578125,
+    "attention": {
+      "correct_pos_mass": 0.2755794370174408,
+      "entropy": 1.132065400481224,
+      "top1_pos_acc": 0.27828125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.020280153751373292,
+          "min": 9.496658667784708e-12,
+          "max": 0.9999899864196777
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.430681237941835,
+          "min": 0.013402094133198261,
+          "max": 0.9735082983970642
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.36605113636363634,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2553409695625305,
+      "entropy": 2.0679028034210205,
+      "top1_pos_acc": 0.3446484375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.17493962078559688,
+          "min": 1.7945922525797187e-11,
+          "max": 0.9999995231628418
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.38177787594678925,
+          "min": 0.008059783838689327,
+          "max": 0.967113733291626
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.41627604166666665,
+    "seq_acc": 0.001953125,
+    "attention": {
+      "correct_pos_mass": 0.16201697766780854,
+      "entropy": 2.3466978311538695,
+      "top1_pos_acc": 0.183984375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0041873058271996765,
+          "min": 1.565501374367617e-11,
+          "max": 0.9992548823356628
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.4695832297242718,
+          "min": 0.021179858595132828,
+          "max": 0.9806407690048218
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia2",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.18074776785714286,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10852912247180939,
+      "entropy": 3.1064425349235534,
+      "top1_pos_acc": 0.15001953125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1397860454041281,
+          "min": 2.8482407404828436e-11,
+          "max": 0.9999992847442627
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.3555521270375193,
+          "min": 0.00820083823055029,
+          "max": 0.9646142721176147
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.6596354166666667,
+    "seq_acc": 0.091015625,
+    "attention": {
+      "correct_pos_mass": 0.2829404330253601,
+      "entropy": 2.0279591739177705,
+      "top1_pos_acc": 0.384765625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.08901697251854873,
+          "min": 7.727829660908458e-12,
+          "max": 0.6150898933410645
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06832787978939894,
+          "min": 6.225402466952801e-05,
+          "max": 0.7802228331565857
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.5784212140339177,
+          "min": 6.579134748108117e-08,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.278515625,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.19058348536491393,
+      "entropy": 2.349257028102875,
+      "top1_pos_acc": 0.3126953125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.06817630860863662,
+          "min": 7.727829660908458e-12,
+          "max": 0.8033994436264038
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.08406725255454459,
+          "min": 6.225402466952801e-05,
+          "max": 0.7802228331565857
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.671565961139958,
+          "min": 6.57912266888161e-08,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.6014322916666667,
+    "seq_acc": 0.0515625,
+    "attention": {
+      "correct_pos_mass": 0.19016534507274627,
+      "entropy": 2.5107632756233214,
+      "top1_pos_acc": 0.320546875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.08170936914137852,
+          "min": 7.727829660908458e-12,
+          "max": 0.6136028170585632
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.055050984841805914,
+          "min": 6.225402466952801e-05,
+          "max": 0.7802228331565857
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.5213510018807871,
+          "min": 1.5694732180548954e-09,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.19771205357142857,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08044889867305756,
+      "entropy": 3.2396620988845823,
+      "top1_pos_acc": 0.13646484375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1025195543265637,
+          "min": 7.72785915120755e-12,
+          "max": 0.8270629048347473
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.07779719670613607,
+          "min": 6.225402466952801e-05,
+          "max": 0.7802228331565857
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.47313571882836614,
+          "min": 9.731806402315366e-20,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.7610026041666667,
+    "seq_acc": 0.151171875,
+    "attention": {
+      "correct_pos_mass": 0.31244521617889404,
+      "entropy": 1.6612837970256806,
+      "top1_pos_acc": 0.4275,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.21814531931063025,
+          "min": 3.302567941343426e-11,
+          "max": 0.951200008392334
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.1802834617800829,
+          "min": 0.00012435336248017848,
+          "max": 0.9972077012062073
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.378577823173709,
+          "min": 1.4056595785353482e-13,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3280184659090909,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.1989763355255127,
+      "entropy": 1.7784970819950103,
+      "top1_pos_acc": 0.2365234375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.12732057199245547,
+          "min": 3.302567941343426e-11,
+          "max": 0.951200008392334
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.2768802745167802,
+          "min": 0.00012435336248017848,
+          "max": 0.9972077012062073
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.3588847909322599,
+          "min": 7.38750015052567e-24,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.5553385416666666,
+    "seq_acc": 0.059375,
+    "attention": {
+      "correct_pos_mass": 0.21573618173599243,
+      "entropy": 2.114718222618103,
+      "top1_pos_acc": 0.3103125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.26466116822796104,
+          "min": 3.302567941343426e-11,
+          "max": 0.9516891837120056
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.13667248949592495,
+          "min": 0.00012435336248017848,
+          "max": 0.9972077012062073
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.31761718655809945,
+          "min": 5.321226473132839e-29,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2242001488095238,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10392968654632569,
+      "entropy": 1.9571112871170044,
+      "top1_pos_acc": 0.1359765625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.11915374332004124,
+          "min": 3.3025616963389126e-11,
+          "max": 0.9516893029212952
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.288456975677867,
+          "min": 0.00012435336248017848,
+          "max": 0.9972077012062073
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.18777344880280672,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.6970052083333333,
+    "seq_acc": 0.193359375,
+    "attention": {
+      "correct_pos_mass": 0.2964146292209625,
+      "entropy": 1.8634471476078034,
+      "top1_pos_acc": 0.382890625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.09337570888240163,
+          "min": 3.4869544317944756e-12,
+          "max": 0.8988808989524841
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.19629555027659346,
+          "min": 0.00607698317617178,
+          "max": 0.709891676902771
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.33398150932498094,
+          "min": 5.855560689875387e-29,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.34985795454545454,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.1906636279821396,
+      "entropy": 2.199815237522125,
+      "top1_pos_acc": 0.2719921875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.08978933473912681,
+          "min": 3.4869544317944756e-12,
+          "max": 0.965736985206604
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.23582741900188167,
+          "min": 0.00607698317617178,
+          "max": 0.709891676902771
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.38553178182462366,
+          "min": 3.7403458609758017e-41,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.2828776041666667,
+    "seq_acc": 0.003125,
+    "attention": {
+      "correct_pos_mass": 0.12565587997436523,
+      "entropy": 2.244999623298645,
+      "top1_pos_acc": 0.146953125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.10167205810546875,
+          "min": 3.4869544317944756e-12,
+          "max": 0.8920117020606995
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.17408356937361352,
+          "min": 0.00607698317617178,
+          "max": 0.709891676902771
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.19886207392186295,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.21586681547619047,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09579850822687148,
+      "entropy": 2.515177857875824,
+      "top1_pos_acc": 0.138515625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.09996219446629653,
+          "min": 3.4869613706883795e-12,
+          "max": 0.9657371044158936
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.235263783019266,
+          "min": 0.00607698317617178,
+          "max": 0.709891676902771
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.2064803926444348,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.4410807291666667,
+    "seq_acc": 0.01015625,
+    "attention": {
+      "correct_pos_mass": 0.21991970121860505,
+      "entropy": 1.0932222485542298,
+      "top1_pos_acc": 0.22921875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.012766218301726551,
+          "min": 6.645152872408744e-09,
+          "max": 0.9999722242355347
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8621208637516673,
+          "min": 0.02390892058610916,
+          "max": 0.9769657254219055
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.4012335037603611,
+          "min": 7.382885704968357e-15,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.39417613636363635,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.24986671447753905,
+      "entropy": 2.0187533020973207,
+      "top1_pos_acc": 0.3319140625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.2639173982201553,
+          "min": 5.658685964249344e-09,
+          "max": 0.9999960660934448
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7664074372082221,
+          "min": 0.014426282607018948,
+          "max": 0.97516930103302
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.48836573903153585,
+          "min": 4.119319767020499e-14,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.35032552083333335,
+    "seq_acc": 0.000390625,
+    "attention": {
+      "correct_pos_mass": 0.10620573669672012,
+      "entropy": 2.06818351149559,
+      "top1_pos_acc": 0.111015625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0020280016130871242,
+          "min": 1.1858179327361995e-08,
+          "max": 0.9997667670249939
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.9127487107265143,
+          "min": 0.046872954815626144,
+          "max": 0.9787371158599854
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.18620249336148487,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2054315476190476,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.11058323204517365,
+      "entropy": 2.394405925273895,
+      "top1_pos_acc": 0.14314453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.212552007039388,
+          "min": 6.73529276795648e-09,
+          "max": 0.9999934434890747
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8111294857072241,
+          "min": 0.013307252898812294,
+          "max": 0.9747341871261597
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.24119056795850213,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5326171875,
+    "seq_acc": 0.030078125,
+    "attention": {
+      "correct_pos_mass": 0.2465977382659912,
+      "entropy": 1.601885598897934,
+      "top1_pos_acc": 0.28453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1021256558488055,
+          "min": 1.0481146617280501e-08,
+          "max": 0.9999949932098389
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7493275005061452,
+          "min": 0.009853786788880825,
+          "max": 0.981273889541626
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.5246177152308023,
+          "min": 1.579696117838536e-13,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.31782670454545453,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.14600924015045166,
+      "entropy": 2.747400724887848,
+      "top1_pos_acc": 0.199296875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.5127035001429116,
+          "min": 1.1791644993763839e-08,
+          "max": 0.9999994039535522
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.5077524622475229,
+          "min": 0.008611150085926056,
+          "max": 0.9794170260429382
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.69662989546613,
+          "min": 3.801538805969784e-10,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.4021484375,
+    "seq_acc": 0.001953125,
+    "attention": {
+      "correct_pos_mass": 0.11584046363830566,
+      "entropy": 2.0125739693641664,
+      "top1_pos_acc": 0.12671875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.03297743444089536,
+          "min": 1.1256431342587803e-08,
+          "max": 0.9999939203262329
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.889783396779755,
+          "min": 0.010630717501044273,
+          "max": 0.9821538925170898
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.228960285893193,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.1789248511904762,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.06244328796863556,
+      "entropy": 3.2719846963882446,
+      "top1_pos_acc": 0.08484375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.4137531685534819,
+          "min": 1.0832515329184389e-08,
+          "max": 0.9999995231628418
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.5601696815019772,
+          "min": 0.00802808627486229,
+          "max": 0.978452742099762
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.4107903223861883,
+          "min": 2.466285297211678e-43,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.6022786458333333,
+    "seq_acc": 0.064453125,
+    "attention": {
+      "correct_pos_mass": 0.3830284118652344,
+      "entropy": 1.4839194893836976,
+      "top1_pos_acc": 0.430546875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.03151736178049227,
+          "min": 7.58895168928575e-11,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7611585030904631,
+          "min": 0.0002840918314177543,
+          "max": 0.9976972937583923
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.2795912626313,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.44438920454545455,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2523285722732544,
+      "entropy": 2.1179258942604067,
+      "top1_pos_acc": 0.3487109375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.08124819964897342,
+          "min": 3.809652246444806e-11,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.5160993287621475,
+          "min": 0.00018790220201481134,
+          "max": 0.9975651502609253
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.4706841017560261,
+          "min": 3.829680095426912e-37,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.4173828125,
+    "seq_acc": 0.001171875,
+    "attention": {
+      "correct_pos_mass": 0.17866209387779236,
+      "entropy": 2.8864020824432375,
+      "top1_pos_acc": 0.194609375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.012229987721384308,
+          "min": 7.410213415104394e-11,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8994411025812596,
+          "min": 0.0002363714447710663,
+          "max": 0.9976297616958618
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.12192858283902391,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.20130208333333333,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09275317579507827,
+      "entropy": 2.7746447801589964,
+      "top1_pos_acc": 0.13416015625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.05786381380057629,
+          "min": 3.612510290906812e-11,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.5454983426317757,
+          "min": 0.0001211177441291511,
+          "max": 0.9974699020385742
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.26661178588867185,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.417578125,
+    "seq_acc": 0.015625,
+    "attention": {
+      "correct_pos_mass": 0.17766362845897674,
+      "entropy": 1.2288672387599946,
+      "top1_pos_acc": 0.183671875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.020880690551385646,
+          "min": 2.9898870934630395e-08,
+          "max": 0.9993913173675537
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.9054010605230564,
+          "min": 0.07893876731395721,
+          "max": 0.9819216728210449
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.3705644728497761,
+          "min": 7.395131847471457e-34,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.381640625,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2348068130016327,
+      "entropy": 2.004430431127548,
+      "top1_pos_acc": 0.2932421875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.21672611794820645,
+          "min": 2.270507337698291e-08,
+          "max": 0.9999946355819702
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8284453824671303,
+          "min": 0.06429200619459152,
+          "max": 0.9820424914360046
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.4091286822063167,
+          "min": 4.168638124965138e-30,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.3824869791666667,
+    "seq_acc": 0.00078125,
+    "attention": {
+      "correct_pos_mass": 0.06419390797615052,
+      "entropy": 2.402695429325104,
+      "top1_pos_acc": 0.08234375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.006452606607366491,
+          "min": 4.663409924887674e-08,
+          "max": 0.9948439598083496
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.9473460595401717,
+          "min": 0.11528592556715012,
+          "max": 0.9818692803382874
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.17648006203733846,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.19211309523809525,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10328981846570968,
+      "entropy": 2.3215840816497804,
+      "top1_pos_acc": 0.121171875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.16882112856264467,
+          "min": 2.457247560982978e-08,
+          "max": 0.9999929666519165
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8433342676986882,
+          "min": 0.06816181540489197,
+          "max": 0.9835876822471619
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.19941692776150174,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.6367838541666667,
+    "seq_acc": 0.13125,
+    "attention": {
+      "correct_pos_mass": 0.3942142879962921,
+      "entropy": 1.4756581425666808,
+      "top1_pos_acc": 0.433828125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.049335492994727156,
+          "min": 1.8495663889339653e-09,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8417775596060404,
+          "min": 6.953503179829568e-05,
+          "max": 0.9960182309150696
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.26610862359768006,
+          "min": 3.9488416318680465e-27,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3432528409090909,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.1809517937898636,
+      "entropy": 2.0084110498428345,
+      "top1_pos_acc": 0.2202734375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.05746546884862388,
+          "min": 1.6836675387210676e-09,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7457751129894722,
+          "min": 5.7577748520998284e-05,
+          "max": 0.9956978559494019
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.3027435042218464,
+          "min": 1.4285271349013428e-22,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.4674479166666667,
+    "seq_acc": 0.008203125,
+    "attention": {
+      "correct_pos_mass": 0.18650844514369966,
+      "entropy": 2.4377910494804382,
+      "top1_pos_acc": 0.2021875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.023205476219271437,
+          "min": 1.5255701146799083e-09,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8837372994128568,
+          "min": 0.00010758609278127551,
+          "max": 0.9959403276443481
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.13019088886402272,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.1745907738095238,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08106669336557389,
+      "entropy": 2.5043821811676024,
+      "top1_pos_acc": 0.10451171875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.03386554965266475,
+          "min": 1.9174615228934044e-09,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7263563857843847,
+          "min": 5.612150926026516e-05,
+          "max": 0.9954904913902283
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.14812873793237002,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.549609375,
+    "seq_acc": 0.055078125,
+    "attention": {
+      "correct_pos_mass": 0.3237197840213776,
+      "entropy": 1.3994884490966797,
+      "top1_pos_acc": 0.3521875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.05606597621266435,
+          "min": 1.8976424598360353e-10,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8071910690679783,
+          "min": 1.7109578038798645e-05,
+          "max": 0.9952086806297302
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.2867822898306498,
+          "min": 1.6200820617898375e-27,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.4134588068181818,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.23824153065681458,
+      "entropy": 2.039534318447113,
+      "top1_pos_acc": 0.2951953125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.07338123530876346,
+          "min": 8.9679999537573e-11,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7177650712176067,
+          "min": 1.5263110981322825e-05,
+          "max": 0.9955655932426453
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.3422770690917969,
+          "min": 4.6240577639805906e-23,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.4537760416666667,
+    "seq_acc": 0.0015625,
+    "attention": {
+      "correct_pos_mass": 0.1686898624897003,
+      "entropy": 2.51889431476593,
+      "top1_pos_acc": 0.19109375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.02207556689227069,
+          "min": 3.951391991385833e-10,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.8703789265950521,
+          "min": 2.1449019186547957e-05,
+          "max": 0.9954564571380615
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.13924130851839794,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_detach",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.18917410714285715,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09587441205978393,
+      "entropy": 2.5507739543914796,
+      "top1_pos_acc": 0.12064453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.04714513025166076,
+          "min": 9.942190126732697e-11,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.7181752447434414,
+          "min": 1.291830722038867e-05,
+          "max": 0.9955044388771057
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.16471219851646896,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.6964192708333333,
+    "seq_acc": 0.20859375,
+    "attention": {
+      "correct_pos_mass": 0.6916758942604065,
+      "entropy": 0.5392113715410233,
+      "top1_pos_acc": 0.730703125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1181766728657048,
+          "min": 4.618976890924387e-05,
+          "max": 0.9599453210830688
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.1326957293254573,
+          "min": 0.0200135949999094,
+          "max": 0.8452821373939514
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1131087563677532,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.4824928977272727,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.48729315519332883,
+      "entropy": 0.7344048887491226,
+      "top1_pos_acc": 0.52140625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.11327454962381503,
+          "min": 3.6120331060374156e-05,
+          "max": 0.9599453210830688
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.21459465957269436,
+          "min": 0.0200135949999094,
+          "max": 0.8452821373939514
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.10294728302374119,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.4110026041666667,
+    "seq_acc": 0.009765625,
+    "attention": {
+      "correct_pos_mass": 0.3357133507728577,
+      "entropy": 0.9212609738111496,
+      "top1_pos_acc": 0.3540625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.08301264915937259,
+          "min": 4.618976890924387e-05,
+          "max": 0.9599453210830688
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.09918652616901162,
+          "min": 0.0200135949999094,
+          "max": 0.8933385610580444
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.08016415490044487,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.29594494047619047,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.23953797101974486,
+      "entropy": 0.917082816362381,
+      "top1_pos_acc": 0.25642578125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.13861844851646896,
+          "min": 3.6120331060374156e-05,
+          "max": 0.9599453210830688
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.22535592632529175,
+          "min": 0.0200135949999094,
+          "max": 0.8933385610580444
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.057937324665210864,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5505208333333333,
+    "seq_acc": 0.014453125,
+    "attention": {
+      "correct_pos_mass": 0.5802181911468506,
+      "entropy": 0.5126497432589531,
+      "top1_pos_acc": 0.606875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.031244384602802554,
+          "min": 3.017090079993068e-07,
+          "max": 0.7775964736938477
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.16342365544016768,
+          "min": 0.018622450530529022,
+          "max": 0.9092615842819214
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.09581568322530606,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.5238991477272728,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.5046796441078186,
+      "entropy": 0.479470519721508,
+      "top1_pos_acc": 0.5306640625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.043937325593901844,
+          "min": 3.017090079993068e-07,
+          "max": 0.7775964736938477
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.25529589211068504,
+          "min": 0.018622450530529022,
+          "max": 0.9092615842819214
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.0847500652220191,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.3553385416666667,
+    "seq_acc": 0.002734375,
+    "attention": {
+      "correct_pos_mass": 0.2908019971847534,
+      "entropy": 0.9489074528217316,
+      "top1_pos_acc": 0.3090625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.02878692120681574,
+          "min": 3.017090079993068e-07,
+          "max": 0.8093461990356445
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.12665607734962747,
+          "min": 0.018622450530529022,
+          "max": 0.9092615842819214
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.05846598425029237,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.3156436011904762,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.24472869634628297,
+      "entropy": 0.5971128791570663,
+      "top1_pos_acc": 0.2595703125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.06456244951413001,
+          "min": 3.017090079993068e-07,
+          "max": 0.8294366002082825
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.2672481734664352,
+          "min": 0.018622450530529022,
+          "max": 0.9092615842819214
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.04468840563738788,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5994791666666667,
+    "seq_acc": 0.099609375,
+    "attention": {
+      "correct_pos_mass": 0.6223184990882874,
+      "entropy": 0.43357376754283905,
+      "top1_pos_acc": 0.632890625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.05604418056767161,
+          "min": 9.422419680049643e-07,
+          "max": 0.9306355118751526
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.14769978965201028,
+          "min": 0.030934255570173264,
+          "max": 0.9041008949279785
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.10305651734514934,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.506534090909091,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.4922795748710632,
+      "entropy": 0.7712481021881104,
+      "top1_pos_acc": 0.532421875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.07371089725959591,
+          "min": 4.897331677966577e-07,
+          "max": 0.9306355118751526
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.22725902278248858,
+          "min": 0.030934255570173264,
+          "max": 0.9041008949279785
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.11286909987286824,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.36647135416666665,
+    "seq_acc": 0.004296875,
+    "attention": {
+      "correct_pos_mass": 0.30548681259155275,
+      "entropy": 0.8485644280910491,
+      "top1_pos_acc": 0.313203125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.047266468942901235,
+          "min": 9.422419680049643e-07,
+          "max": 0.9713048338890076
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.11584822336832683,
+          "min": 0.030934255570173264,
+          "max": 0.9041008949279785
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.06961932123443226,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2875186011904762,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2400638782978058,
+      "entropy": 0.9667453914880753,
+      "top1_pos_acc": 0.25908203125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.10466383569034529,
+          "min": 4.897331677966577e-07,
+          "max": 0.9713048338890076
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.23856626345787518,
+          "min": 0.030934255570173264,
+          "max": 0.9041008949279785
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.06766995677241573,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 1.0,
+    "seq_acc": 1.0,
+    "attention": {
+      "correct_pos_mass": 0.9465927696228027,
+      "entropy": 0.22211649119853974,
+      "top1_pos_acc": 0.99984375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.16079707541116853,
+          "min": 1.0394068112873356e-06,
+          "max": 0.999847412109375
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.10537160361685403,
+          "min": 0.0009777592495083809,
+          "max": 0.7938899993896484
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.10963156723394626,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.532421875,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.5155964732170105,
+      "entropy": 0.6814507573843003,
+      "top1_pos_acc": 0.5482421875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.37273941226121854,
+          "min": 9.602973705113982e-07,
+          "max": 0.9998605251312256
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.19403555242026724,
+          "min": 0.0010001079645007849,
+          "max": 0.7953128218650818
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.0895031538242247,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.9998697916666667,
+    "seq_acc": 0.99921875,
+    "attention": {
+      "correct_pos_mass": 0.9195865106582641,
+      "entropy": 0.3569220080971718,
+      "top1_pos_acc": 0.998671875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.13123626708984376,
+          "min": 1.305746081925463e-06,
+          "max": 0.9998831748962402
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.055910135669472776,
+          "min": 0.0010696796234697104,
+          "max": 0.7955964207649231
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.10399879738136573,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.32140997023809526,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2540084946155548,
+      "entropy": 0.8746315121650696,
+      "top1_pos_acc": 0.26919921875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.423277810179157,
+          "min": 1.373592908748833e-06,
+          "max": 0.9999040365219116
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.18863010547779224,
+          "min": 0.001100852619856596,
+          "max": 0.799572229385376
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.05859244546772521,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.8153645833333333,
+    "seq_acc": 0.381640625,
+    "attention": {
+      "correct_pos_mass": 0.7595216131210327,
+      "entropy": 0.5472940862178802,
+      "top1_pos_acc": 0.80765625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1900783296910728,
+          "min": 4.3870645072274783e-07,
+          "max": 0.9999954700469971
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.11785596010161609,
+          "min": 0.003224292304366827,
+          "max": 0.7909405827522278
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.10216763566179973,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.49137073863636366,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.4839432692527771,
+      "entropy": 0.8742171287536621,
+      "top1_pos_acc": 0.51453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.321614990234375,
+          "min": 5.227066139923409e-07,
+          "max": 0.9999961853027344
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.20558847659971655,
+          "min": 0.0032663033343851566,
+          "max": 0.7923162579536438
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.09829629060698719,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.4932942708333333,
+    "seq_acc": 0.009765625,
+    "attention": {
+      "correct_pos_mass": 0.4448266625404358,
+      "entropy": 0.8761116027832031,
+      "top1_pos_acc": 0.45765625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.15485498546082296,
+          "min": 4.55188256864858e-07,
+          "max": 0.999994158744812
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.0712909006189417,
+          "min": 0.0033061427529901266,
+          "max": 0.7969719767570496
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.08951516469319662,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.29977678571428573,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.23682433009147644,
+      "entropy": 0.9015890389680863,
+      "top1_pos_acc": 0.25283203125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.3154067428023727,
+          "min": 6.797196192565025e-07,
+          "max": 0.9999957084655762
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.20439646591374905,
+          "min": 0.0036523372400552034,
+          "max": 0.7978472113609314
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.05379408636210877,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.9470052083333333,
+    "seq_acc": 0.69140625,
+    "attention": {
+      "correct_pos_mass": 0.8312595891952514,
+      "entropy": 0.47945866733789444,
+      "top1_pos_acc": 0.8809375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.14519046504323074,
+          "min": 5.3418878207586035e-15,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.12100271318016982,
+          "min": 0.008099757134914398,
+          "max": 0.8406544327735901
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1398100131895484,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.5279829545454545,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.4631678056716919,
+      "entropy": 1.126021581888199,
+      "top1_pos_acc": 0.504375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.33996929075659776,
+          "min": 6.5843835104269915e-15,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.21006441535019293,
+          "min": 0.008260265924036503,
+          "max": 0.8437700271606445
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.12127675591445551,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.6522135416666667,
+    "seq_acc": 0.06015625,
+    "attention": {
+      "correct_pos_mass": 0.5115487790107727,
+      "entropy": 0.7192321419715881,
+      "top1_pos_acc": 0.518515625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.10280007162211854,
+          "min": 7.194852013974427e-15,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.08204450348277151,
+          "min": 0.007938437163829803,
+          "max": 0.8411939144134521
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.0978032773806725,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2889322916666667,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.22998520255088806,
+      "entropy": 1.183356022834778,
+      "top1_pos_acc": 0.24958984375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.2502489414921513,
+          "min": 7.249843934009018e-15,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.2183923386938778,
+          "min": 0.008567831479012966,
+          "max": 0.8434630036354065
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.0755861023325979,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 1.0,
+    "seq_acc": 1.0,
+    "attention": {
+      "correct_pos_mass": 0.9733173179626465,
+      "entropy": 0.11670003533363342,
+      "top1_pos_acc": 0.9996875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.11083793872740211,
+          "min": 1.8362388923975773e-15,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.09675850426278464,
+          "min": 0.003310493193566799,
+          "max": 0.808643102645874
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.13092853220497688,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.47947443181818183,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.49211002588272096,
+      "entropy": 0.8530671864748001,
+      "top1_pos_acc": 0.50171875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.41139275899747524,
+          "min": 1.7472856098592988e-15,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.18749236688381288,
+          "min": 0.0034907814115285873,
+          "max": 0.8087117075920105
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.07973755324759134,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.9885416666666667,
+    "seq_acc": 0.9328125,
+    "attention": {
+      "correct_pos_mass": 0.9195394134521484,
+      "entropy": 0.24116308689117433,
+      "top1_pos_acc": 0.96796875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.06310049975359881,
+          "min": 1.7694539443966015e-15,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.052331696027590906,
+          "min": 0.00338256754912436,
+          "max": 0.8080272078514099
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.11944765820915317,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.28216145833333334,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2457076895236969,
+      "entropy": 0.9226691424846649,
+      "top1_pos_acc": 0.2505078125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.3225793833791474,
+          "min": 1.967075624836976e-15,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.19074709668571566,
+          "min": 0.0035299856681376696,
+          "max": 0.8096384406089783
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.05110243950361087,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.981640625,
+    "seq_acc": 0.890625,
+    "attention": {
+      "correct_pos_mass": 0.8996020078659057,
+      "entropy": 0.2443692557513714,
+      "top1_pos_acc": 0.944296875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.10191123869360948,
+          "min": 1.0223244966295567e-16,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.11430151404404058,
+          "min": 0.01024733018130064,
+          "max": 0.8864030241966248
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1378892168184606,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.4700639204545455,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.482764253616333,
+      "entropy": 0.7621677815914154,
+      "top1_pos_acc": 0.499921875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.24832840989275676,
+          "min": 1.0601740315287171e-16,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.21037856404374286,
+          "min": 0.010417860932648182,
+          "max": 0.888444721698761
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.09615698093321265,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.6631510416666667,
+    "seq_acc": 0.059375,
+    "attention": {
+      "correct_pos_mass": 0.5485798859596253,
+      "entropy": 0.39276106357574464,
+      "top1_pos_acc": 0.544296875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.05542507760318709,
+          "min": 1.355305655166084e-16,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06875288880901573,
+          "min": 0.010641767643392086,
+          "max": 0.8874708414077759
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.10592402846724899,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2908668154761905,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.24034387946128846,
+      "entropy": 0.664182397723198,
+      "top1_pos_acc": 0.2494140625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.2133335452609592,
+          "min": 1.0682770928092865e-16,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.2131999988320433,
+          "min": 0.01058284379541874,
+          "max": 0.8901791572570801
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.05182596300855095,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.9992838541666667,
+    "seq_acc": 0.995703125,
+    "attention": {
+      "correct_pos_mass": 0.9367072677612305,
+      "entropy": 0.23290535509586335,
+      "top1_pos_acc": 0.994609375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.12106100873249333,
+          "min": 2.554084060132217e-13,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.10836149076136146,
+          "min": 0.007741451263427734,
+          "max": 0.8859521746635437
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1490037894830471,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.4831321022727273,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.48664557933807373,
+      "entropy": 0.9805922359228134,
+      "top1_pos_acc": 0.513125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.35003640709853756,
+          "min": 2.7040999647787167e-13,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.20480645528653774,
+          "min": 0.007681938353925943,
+          "max": 0.8865950107574463
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.11215139947286466,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.8462239583333333,
+    "seq_acc": 0.41640625,
+    "attention": {
+      "correct_pos_mass": 0.7303265881538391,
+      "entropy": 0.4984532505273819,
+      "top1_pos_acc": 0.732890625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.07522823333740235,
+          "min": 2.3175848718436087e-13,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06236979072476611,
+          "min": 0.0077011617831885815,
+          "max": 0.8839813470840454
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1201042726304796,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.28664434523809523,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.24221864223480224,
+      "entropy": 0.9003173977136611,
+      "top1_pos_acc": 0.2544140625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.26653348098566504,
+          "min": 2.747039791820005e-13,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.20978600490240404,
+          "min": 0.00776370195671916,
+          "max": 0.8853219747543335
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.06047494888305664,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.6922526041666667,
+    "seq_acc": 0.0765625,
+    "attention": {
+      "correct_pos_mass": 0.1277888160943985,
+      "entropy": 2.774132239818573,
+      "top1_pos_acc": 0.4553125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0242998444161764,
+          "min": 1.5159770510927928e-25,
+          "max": 0.9997398257255554
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.08168561749342011,
+          "min": 0.007155857048928738,
+          "max": 0.712172269821167
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.12406925294457412,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3228338068181818,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10240233093500137,
+      "entropy": 2.8964647173881533,
+      "top1_pos_acc": 0.374921875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.08496752808733685,
+          "min": 1.5159770510927928e-25,
+          "max": 0.9999996423721313
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.13725311000172685,
+          "min": 0.007155857048928738,
+          "max": 0.712172269821167
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.057599386587375546,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.5422526041666667,
+    "seq_acc": 0.006640625,
+    "attention": {
+      "correct_pos_mass": 0.0730930095911026,
+      "entropy": 3.4112926959991454,
+      "top1_pos_acc": 0.27,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.009980481612829514,
+          "min": 1.5159770510927928e-25,
+          "max": 0.9997398257255554
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.058502897804166065,
+          "min": 0.007155857048928738,
+          "max": 0.7620424032211304
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1013056790387189,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.17468377976190477,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.0482341742515564,
+      "entropy": 3.5558289289474487,
+      "top1_pos_acc": 0.18130859375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.04295378178726008,
+          "min": 1.5159654646982474e-25,
+          "max": 0.9999996423721313
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.14786861372582707,
+          "min": 0.007155857048928738,
+          "max": 0.7620424032211304
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.028530983630521797,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.7294921875,
+    "seq_acc": 0.1546875,
+    "attention": {
+      "correct_pos_mass": 0.11689282357692718,
+      "entropy": 2.947025811672211,
+      "top1_pos_acc": 0.573359375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.03644447256879109,
+          "min": 4.800027185993753e-17,
+          "max": 0.993980884552002
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.08018975002009694,
+          "min": 0.0024857528042048216,
+          "max": 0.6667541861534119
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.11810803576213558,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.4009588068181818,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08864240854978561,
+      "entropy": 3.2329994559288027,
+      "top1_pos_acc": 0.4593359375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.302476183263267,
+          "min": 4.800027185993753e-17,
+          "max": 0.999984622001648
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.1219646165429092,
+          "min": 0.0024857528042048216,
+          "max": 0.6667541861534119
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.08603165463703434,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.5322916666666667,
+    "seq_acc": 0.010546875,
+    "attention": {
+      "correct_pos_mass": 0.06115529358386993,
+      "entropy": 3.6482664942741394,
+      "top1_pos_acc": 0.23546875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.02247775007177282,
+          "min": 4.800027185993753e-17,
+          "max": 0.993980884552002
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.07510230476473585,
+          "min": 0.0024857528042048216,
+          "max": 0.7676435708999634
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.06646489814475731,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.12955729166666666,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.040010005980730054,
+      "entropy": 3.862223732471466,
+      "top1_pos_acc": 0.193828125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.15062579920262467,
+          "min": 4.799990459174556e-17,
+          "max": 0.999984622001648
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.15183274304425276,
+          "min": 0.0024857528042048216,
+          "max": 0.7676435708999634
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.044847724113935304,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.6525390625,
+    "seq_acc": 0.059375,
+    "attention": {
+      "correct_pos_mass": 0.16010461747646332,
+      "entropy": 2.5114696860313415,
+      "top1_pos_acc": 0.419296875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.033980168249548935,
+          "min": 2.1616768350889762e-25,
+          "max": 0.998812198638916
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.08850300207370665,
+          "min": 0.004138284828513861,
+          "max": 0.7704835534095764
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.06693289547431759,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.31985085227272725,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10522248208522797,
+      "entropy": 2.7400763273239135,
+      "top1_pos_acc": 0.295234375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.058283954713402725,
+          "min": 2.1616768350889762e-25,
+          "max": 0.9996775388717651
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.15385212363266362,
+          "min": 0.004138284828513861,
+          "max": 0.7704835534095764
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.04658014390526748,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.5520833333333334,
+    "seq_acc": 0.01015625,
+    "attention": {
+      "correct_pos_mass": 0.1054609763622284,
+      "entropy": 3.2373908877372743,
+      "top1_pos_acc": 0.361875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.020116255901477954,
+          "min": 2.1616768350889762e-25,
+          "max": 0.998812198638916
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06782957901189357,
+          "min": 0.004138284828513861,
+          "max": 0.8665705323219299
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.06106824121357482,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.13214285714285715,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.04781734988093376,
+      "entropy": 3.4706523299217222,
+      "top1_pos_acc": 0.120390625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.03486444543909144,
+          "min": 2.1616768350889762e-25,
+          "max": 0.9996775388717651
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.17778493151252653,
+          "min": 0.004138284828513861,
+          "max": 0.8665705323219299
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.027128385261253073,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.8804036458333333,
+    "seq_acc": 0.414453125,
+    "attention": {
+      "correct_pos_mass": 0.1674204522371292,
+      "entropy": 2.646019756793976,
+      "top1_pos_acc": 0.875703125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.008511988477009099,
+          "min": 3.7328803472650326e-31,
+          "max": 0.9999922513961792
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06404971587948682,
+          "min": 0.0007807973888702691,
+          "max": 0.7867506742477417
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.16269921744742044,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.5235440340909091,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.1009102213382721,
+      "entropy": 3.1442581534385683,
+      "top1_pos_acc": 0.499375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.3499535109357136,
+          "min": 2.789832010956267e-31,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.10908990301736972,
+          "min": 0.0008506560698151588,
+          "max": 0.7875333428382874
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.09462115636686,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.5756510416666667,
+    "seq_acc": 0.01328125,
+    "attention": {
+      "correct_pos_mass": 0.08273657232522964,
+      "entropy": 3.2630533933639527,
+      "top1_pos_acc": 0.593125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.007284798062877891,
+          "min": 7.748890734066862e-31,
+          "max": 0.9999822378158569
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.03738196914578661,
+          "min": 0.0008187286439351737,
+          "max": 0.788544237613678
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1249005800412025,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2353608630952381,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.03870985642075539,
+      "entropy": 3.9368616342544556,
+      "top1_pos_acc": 0.2421875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.30297698786229266,
+          "min": 4.708589323913655e-31,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.11005226370729046,
+          "min": 0.0008636880666017532,
+          "max": 0.7845030426979065
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.05631406831152645,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.8167317708333334,
+    "seq_acc": 0.280859375,
+    "attention": {
+      "correct_pos_mass": 0.14440154671669006,
+      "entropy": 2.6699411869049072,
+      "top1_pos_acc": 0.710859375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.014262515277397341,
+          "min": 3.1393537866692188e-21,
+          "max": 0.9997279047966003
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06332282252428008,
+          "min": 0.0008317033061757684,
+          "max": 0.7375037670135498
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1217233234498559,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.4889559659090909,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.10405148029327392,
+      "entropy": 2.854436457157135,
+      "top1_pos_acc": 0.458984375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.06802891173013827,
+          "min": 1.0408124255709389e-21,
+          "max": 0.9999407529830933
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.10244840854551734,
+          "min": 0.000946047599427402,
+          "max": 0.7462520003318787
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.08327019924070778,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.5953125,
+    "seq_acc": 0.02421875,
+    "attention": {
+      "correct_pos_mass": 0.0758813527226448,
+      "entropy": 3.276009678840637,
+      "top1_pos_acc": 0.375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.005629926787482368,
+          "min": 1.085354425385268e-20,
+          "max": 0.9993188381195068
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.045748118647822626,
+          "min": 0.0007376692374236882,
+          "max": 0.7208797335624695
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.08607053497691214,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2089657738095238,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.04835886850953102,
+      "entropy": 3.4861447691917418,
+      "top1_pos_acc": 0.2280078125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.027033560128859532,
+          "min": 1.64860943198681e-21,
+          "max": 0.9999144077301025
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.10415627561969522,
+          "min": 0.0009300648234784603,
+          "max": 0.7402876615524292
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.04580093996024426,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.49069010416666664,
+    "seq_acc": 0.016015625,
+    "attention": {
+      "correct_pos_mass": 0.08828876078128815,
+      "entropy": 2.930364656448364,
+      "top1_pos_acc": 0.261171875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.07448407498801626,
+          "min": 1.5542212843125077e-16,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06616332775209008,
+          "min": 0.004253569059073925,
+          "max": 0.7547677755355835
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1290005418730945,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3573863636363636,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09374818325042725,
+      "entropy": 3.123438334465027,
+      "top1_pos_acc": 0.2740625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.3491946169225181,
+          "min": 4.489900366037576e-16,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.10711953651614306,
+          "min": 0.003751997137442231,
+          "max": 0.7577955722808838
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.03486838061635087,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.3811848958333333,
+    "seq_acc": 0.00078125,
+    "attention": {
+      "correct_pos_mass": 0.048815292567014695,
+      "entropy": 3.648941123485565,
+      "top1_pos_acc": 0.148828125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.028086798868061584,
+          "min": 2.433836147976333e-16,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06778696578225972,
+          "min": 0.004267486743628979,
+          "max": 0.7200708389282227
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.09427245434419608,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.11255580357142857,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.03644570052623749,
+      "entropy": 3.8126042008399965,
+      "top1_pos_acc": 0.12453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.2038921007697965,
+          "min": 5.320125003244799e-16,
+          "max": 1.0
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.14119411515600888,
+          "min": 0.003812133800238371,
+          "max": 0.7562463879585266
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.021455315483940973,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.9189453125,
+    "seq_acc": 0.56328125,
+    "attention": {
+      "correct_pos_mass": 0.16951753973960876,
+      "entropy": 2.625914788246155,
+      "top1_pos_acc": 0.908515625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.011823797167801275,
+          "min": 3.7716444571865464e-22,
+          "max": 0.9999979734420776
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.07691793325470715,
+          "min": 0.0019181135576218367,
+          "max": 0.8403679728507996
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.15468966832975062,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.5265625,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09853735268115997,
+      "entropy": 3.134605073928833,
+      "top1_pos_acc": 0.5116796875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.32898281748701885,
+          "min": 2.1067530118466216e-22,
+          "max": 0.9999996423721313
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.1355802205713784,
+          "min": 0.0019183780532330275,
+          "max": 0.8449444770812988
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.0823300891969262,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.6503255208333333,
+    "seq_acc": 0.046484375,
+    "attention": {
+      "correct_pos_mass": 0.09060674786567688,
+      "entropy": 3.2228769183158876,
+      "top1_pos_acc": 0.546953125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.009166860256666019,
+          "min": 5.602203887034339e-22,
+          "max": 0.9999978542327881
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.04419402793601707,
+          "min": 0.002025263849645853,
+          "max": 0.8371821045875549
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.11804815221715856,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.2428199404761905,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.040144485533237455,
+      "entropy": 3.835891234874725,
+      "top1_pos_acc": 0.24673828125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.24229258878731433,
+          "min": 1.4636202118043875e-22,
+          "max": 0.9999995231628418
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.1357575042159469,
+          "min": 0.0019780744332820177,
+          "max": 0.8389468193054199
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.049321645571861736,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.7815104166666667,
+    "seq_acc": 0.1671875,
+    "attention": {
+      "correct_pos_mass": 0.13732423961162568,
+      "entropy": 2.8547800064086912,
+      "top1_pos_acc": 0.6928125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.012864543054162002,
+          "min": 3.6443520557815755e-15,
+          "max": 0.9997286200523376
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.09097753524780273,
+          "min": 0.005595294758677483,
+          "max": 0.8096562027931213
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.12817840901816763,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.4920809659090909,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09250951051712036,
+      "entropy": 3.199107623100281,
+      "top1_pos_acc": 0.492421875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.2770531212411276,
+          "min": 2.040190450052783e-15,
+          "max": 0.9999991655349731
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.14994169700436477,
+          "min": 0.0056788185611367226,
+          "max": 0.8114563226699829
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.08435053802118068,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.5720052083333333,
+    "seq_acc": 0.01484375,
+    "attention": {
+      "correct_pos_mass": 0.06699394553899765,
+      "entropy": 3.598615598678589,
+      "top1_pos_acc": 0.317421875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.006892329881220688,
+          "min": 4.337476998937401e-15,
+          "max": 0.9997135996818542
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.07580153500592267,
+          "min": 0.006057016551494598,
+          "max": 0.8035787343978882
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.0870305492259838,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.20243675595238095,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.04182252243161202,
+      "entropy": 3.7847376823425294,
+      "top1_pos_acc": 0.24166015625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.13923188621615187,
+          "min": 1.1569489618857296e-15,
+          "max": 0.9999970197677612
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.1617941359531732,
+          "min": 0.00643116096034646,
+          "max": 0.8031297326087952
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.04638780570324556,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.8744140625,
+    "seq_acc": 0.376953125,
+    "attention": {
+      "correct_pos_mass": 0.15371795535087585,
+      "entropy": 2.8023741841316223,
+      "top1_pos_acc": 0.81953125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.009872285941751992,
+          "min": 1.6993881413293783e-14,
+          "max": 0.999543309211731
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.08873792601794732,
+          "min": 0.0047794184647500515,
+          "max": 0.8218216300010681
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.1356059027881157,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.5354758522727273,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09735832780599595,
+      "entropy": 3.120495319366455,
+      "top1_pos_acc": 0.5048828125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.24269256684838272,
+          "min": 1.3921418474927526e-14,
+          "max": 0.9998619556427002
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.14811764042551925,
+          "min": 0.0048490711487829685,
+          "max": 0.8142686486244202
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.09336211832558236,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.5767578125,
+    "seq_acc": 0.024609375,
+    "attention": {
+      "correct_pos_mass": 0.07555202752351761,
+      "entropy": 3.433882248401642,
+      "top1_pos_acc": 0.3453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.012435767267957146,
+          "min": 3.1350512192784147e-14,
+          "max": 0.9996939897537231
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.06500925370204595,
+          "min": 0.004700872581452131,
+          "max": 0.8182855844497681
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.0950193664174021,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "msia3_sum",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.24462425595238096,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.043297453671693804,
+      "entropy": 3.706367588043213,
+      "top1_pos_acc": 0.25314453125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.12820138107111426,
+          "min": 1.6983025839041772e-14,
+          "max": 0.9998749494552612
+        },
+        {
+          "index": 1,
+          "name": "content_gate",
+          "mean": 0.15589555010383513,
+          "min": 0.004894498735666275,
+          "max": 0.8086473345756531
+        },
+        {
+          "index": 2,
+          "name": "cascade_structure",
+          "mean": 0.05317952732980987,
+          "min": 0.0,
+          "max": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5098958333333333,
+    "seq_acc": 0.048046875,
+    "attention": {
+      "correct_pos_mass": 0.25502755045890807,
+      "entropy": 1.859586763381958,
+      "top1_pos_acc": 0.27921875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.00931075697991906,
+          "min": 7.526770547973405e-13,
+          "max": 0.542220950126648
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.2875,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.1860286784172058,
+      "entropy": 2.1093379974365236,
+      "top1_pos_acc": 0.21546875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.01775742141211905,
+          "min": 7.526770547973405e-13,
+          "max": 0.7159358859062195
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.4044921875,
+    "seq_acc": 0.005078125,
+    "attention": {
+      "correct_pos_mass": 0.17872769594192506,
+      "entropy": 2.489225780963898,
+      "top1_pos_acc": 0.21078125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.007640382331094624,
+          "min": 7.526770547973405e-13,
+          "max": 0.554783284664154
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.17302827380952382,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08172374427318572,
+      "entropy": 3.208166313171387,
+      "top1_pos_acc": 0.1034375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.021031424439983605,
+          "min": 7.526755911244076e-13,
+          "max": 0.715936005115509
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.46341145833333336,
+    "seq_acc": 0.019921875,
+    "attention": {
+      "correct_pos_mass": 0.24211087465286255,
+      "entropy": 2.0031680524349214,
+      "top1_pos_acc": 0.283984375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.01156793268715463,
+          "min": 2.7662859389222458e-15,
+          "max": 0.5709940791130066
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.31477272727272726,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.1790461391210556,
+      "entropy": 2.1542359471321104,
+      "top1_pos_acc": 0.215625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.018121932541451804,
+          "min": 2.7662859389222458e-15,
+          "max": 0.7096495032310486
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.34934895833333335,
+    "seq_acc": 0.003515625,
+    "attention": {
+      "correct_pos_mass": 0.14778732717037202,
+      "entropy": 2.6364855647087095,
+      "top1_pos_acc": 0.1665625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.00828538226492611,
+          "min": 2.7662859389222458e-15,
+          "max": 0.5526653528213501
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.1465215773809524,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08210314154624938,
+      "entropy": 3.220820701122284,
+      "top1_pos_acc": 0.10546875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.017144722644193672,
+          "min": 2.7662859389222458e-15,
+          "max": 0.709649384021759
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5272135416666667,
+    "seq_acc": 0.049609375,
+    "attention": {
+      "correct_pos_mass": 0.2790115678310394,
+      "entropy": 1.2299043834209442,
+      "top1_pos_acc": 0.262578125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0021053903858836106,
+          "min": 2.6598126269029593e-16,
+          "max": 0.5515986084938049
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3233309659090909,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.2185976469516754,
+      "entropy": 1.816190493106842,
+      "top1_pos_acc": 0.2573046875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.004297407603845364,
+          "min": 2.6598126269029593e-16,
+          "max": 0.5515986084938049
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 0,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.43287760416666665,
+    "seq_acc": 0.00703125,
+    "attention": {
+      "correct_pos_mass": 0.1957339096069336,
+      "entropy": 1.3440996170043946,
+      "top1_pos_acc": 0.20296875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0014761848214231892,
+          "min": 2.6598126269029593e-16,
+          "max": 0.5515986084938049
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 0,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.12075892857142857,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.08566992372274398,
+      "entropy": 2.801283800601959,
+      "top1_pos_acc": 0.12033203125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.007129736829687048,
+          "min": 2.6598126269029593e-16,
+          "max": 0.5515987873077393
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.44947916666666665,
+    "seq_acc": 0.015625,
+    "attention": {
+      "correct_pos_mass": 0.23405263423919678,
+      "entropy": 1.103557103872299,
+      "top1_pos_acc": 0.2278125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.006752607473512975,
+          "min": 5.84227978495111e-12,
+          "max": 0.9638301730155945
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.4029474431818182,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.25641526222229005,
+      "entropy": 2.235903191566467,
+      "top1_pos_acc": 0.37078125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1291088071683558,
+          "min": 6.624262770260625e-12,
+          "max": 0.9993695616722107
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.36875,
+    "seq_acc": 0.000390625,
+    "attention": {
+      "correct_pos_mass": 0.11396497279405594,
+      "entropy": 2.555243992805481,
+      "top1_pos_acc": 0.13,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0015837715731726752,
+          "min": 6.465752846324113e-12,
+          "max": 0.9087777733802795
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.196875,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.11836812317371369,
+      "entropy": 3.408701455593109,
+      "top1_pos_acc": 0.1681640625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.11360107139304833,
+          "min": 6.972795171117374e-12,
+          "max": 0.9991760849952698
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.4899088541666667,
+    "seq_acc": 0.043359375,
+    "attention": {
+      "correct_pos_mass": 0.23678701519966125,
+      "entropy": 1.489417940378189,
+      "top1_pos_acc": 0.25609375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.021511393523797755,
+          "min": 6.976939581626596e-10,
+          "max": 0.9964786171913147
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3716619318181818,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.19329644203186036,
+      "entropy": 2.6150801181793213,
+      "top1_pos_acc": 0.325625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.26122418380365137,
+          "min": 6.202082181161472e-10,
+          "max": 0.9999663829803467
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.37200520833333334,
+    "seq_acc": 0.000390625,
+    "attention": {
+      "correct_pos_mass": 0.11380029886960984,
+      "entropy": 2.3899446725845337,
+      "top1_pos_acc": 0.115234375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.007279857470665449,
+          "min": 7.569410653829323e-10,
+          "max": 0.9905029535293579
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.1780877976190476,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.07446000576019288,
+      "entropy": 3.682993304729462,
+      "top1_pos_acc": 0.1437109375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.20753927913712866,
+          "min": 7.728751527658062e-10,
+          "max": 0.9999611377716064
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.5008463541666667,
+    "seq_acc": 0.03125,
+    "attention": {
+      "correct_pos_mass": 0.2927370297908783,
+      "entropy": 1.0670824885368346,
+      "top1_pos_acc": 0.298203125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.010988648344830768,
+          "min": 8.697175618577191e-11,
+          "max": 0.985499382019043
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.40678267045454547,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.25077304244041443,
+      "entropy": 2.329934096336365,
+      "top1_pos_acc": 0.3851953125,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.2215819940334413,
+          "min": 7.359000214757216e-11,
+          "max": 0.9999734163284302
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 1,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.3873697916666667,
+    "seq_acc": 0.002734375,
+    "attention": {
+      "correct_pos_mass": 0.15066967904567719,
+      "entropy": 2.0360251128673554,
+      "top1_pos_acc": 0.155390625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.002653969798559024,
+          "min": 1.193597720661188e-10,
+          "max": 0.9740375280380249
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 1,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.18699776785714287,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09962224334478378,
+      "entropy": 3.4083507776260378,
+      "top1_pos_acc": 0.1702734375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.18725751335238233,
+          "min": 9.106533582770027e-11,
+          "max": 0.9999667406082153
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.4515625,
+    "seq_acc": 0.013671875,
+    "attention": {
+      "correct_pos_mass": 0.23099222183227539,
+      "entropy": 1.3127861499786377,
+      "top1_pos_acc": 0.23671875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.006204611092078977,
+          "min": 9.559232572176057e-11,
+          "max": 0.9647411108016968
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.38700284090909093,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.27961313247680664,
+      "entropy": 2.046125340461731,
+      "top1_pos_acc": 0.35796875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.07255108251804258,
+          "min": 6.824095455382206e-11,
+          "max": 0.9982625842094421
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.37740885416666664,
+    "seq_acc": 0.001171875,
+    "attention": {
+      "correct_pos_mass": 0.09932203888893128,
+      "entropy": 3.0586534261703493,
+      "top1_pos_acc": 0.13015625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.0014157937264736788,
+          "min": 1.3510616236889206e-10,
+          "max": 0.8894742131233215
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 0,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.18510044642857143,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.11666092455387116,
+      "entropy": 3.2977882862091064,
+      "top1_pos_acc": 0.149140625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.05425628308896665,
+          "min": 6.60225485393795e-11,
+          "max": 0.9978860020637512
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.461328125,
+    "seq_acc": 0.033203125,
+    "attention": {
+      "correct_pos_mass": 0.229507657289505,
+      "entropy": 1.5217339456081391,
+      "top1_pos_acc": 0.227265625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.023094974261958424,
+          "min": 1.2703794960433612e-10,
+          "max": 0.9954767823219299
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.37471590909090907,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.20236220598220825,
+      "entropy": 2.5531812071800233,
+      "top1_pos_acc": 0.3252734375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.21425348514463843,
+          "min": 1.2536312266053784e-10,
+          "max": 0.9998332262039185
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.36529947916666666,
+    "seq_acc": 0.000390625,
+    "attention": {
+      "correct_pos_mass": 0.09909848541021347,
+      "entropy": 2.65399352312088,
+      "top1_pos_acc": 0.120625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.008631188663435572,
+          "min": 2.34028296741684e-10,
+          "max": 0.9882873892784119
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 1,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.17154017857142856,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.07123789995908737,
+      "entropy": 3.6635192751884462,
+      "top1_pos_acc": 0.13498046875,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.12724266523196373,
+          "min": 1.180056469207713e-10,
+          "max": 0.9998629093170166
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 5,
+    "tok_acc": 0.4210286458333333,
+    "seq_acc": 0.01015625,
+    "attention": {
+      "correct_pos_mass": 0.2012033784389496,
+      "entropy": 1.3355312943458557,
+      "top1_pos_acc": 0.184765625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.017220097518548732,
+          "min": 5.556881066404173e-10,
+          "max": 0.9951533079147339
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 40,
+    "test_N": 10,
+    "tok_acc": 0.3964488636363636,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.24130372762680052,
+      "entropy": 2.3943159699440004,
+      "top1_pos_acc": 0.3452734375,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.1607440380933808,
+          "min": 5.65592073176191e-10,
+          "max": 0.9997902512550354
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 2,
+    "condition": "fixed_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 5,
+    "tok_acc": 0.35084635416666665,
+    "seq_acc": 0.0015625,
+    "attention": {
+      "correct_pos_mass": 0.09794964164495468,
+      "entropy": 2.5400883078575136,
+      "top1_pos_acc": 0.112265625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.005341542444111389,
+          "min": 1.2247644010088266e-09,
+          "max": 0.9683246612548828
+        }
+      ]
+    }
+  },
+  {
+    "name": "single",
+    "seed": 2,
+    "nl": 2,
+    "condition": "proportional_N",
+    "train_L": 20,
+    "train_N": 5,
+    "test_L": 80,
+    "test_N": 20,
+    "tok_acc": 0.18141741071428572,
+    "seq_acc": 0.0,
+    "attention": {
+      "correct_pos_mass": 0.09608278781175614,
+      "entropy": 3.5558389544487,
+      "top1_pos_acc": 0.155625,
+      "surfaces": [
+        {
+          "index": 0,
+          "name": "bilinear",
+          "mean": 0.08024629946108218,
+          "min": 4.780191242836906e-10,
+          "max": 0.99969482421875
+        }
+      ]
+    }
+  }
+]
